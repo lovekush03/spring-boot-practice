@@ -1,12 +1,10 @@
-package com.example.demo.controller;
+package com.example.demo.Controller;
 
 import com.example.demo.DTO.UserRequestDTO;
 import com.example.demo.Service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.http.ResponseEntity;
-import org.springframework.retry.annotation.Backoff;
-import org.springframework.retry.annotation.Retryable;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

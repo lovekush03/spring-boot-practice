@@ -1,7 +1,7 @@
-package com.example.demo.controller;
+package com.example.demo.Controller;
 
 import com.example.demo.Service.StudentService;
-import com.example.demo.models.Student;
+import com.example.demo.Models.Student;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

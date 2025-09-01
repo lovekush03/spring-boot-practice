@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: demo
+  data:
+    mongodb:
+      uri: ${DB_URL}
+      database: ${DB_NAME}
+      auto-index-creation: true
+
+server:
+  port: 8089
+app:
+  message: This message is from common profile file

@@ -2,7 +2,6 @@ package com.example.demo;
 
 import com.example.demo.Exception.InvalidUserException;
 import com.example.demo.Exception.ProductNotFoundException;
-import com.example.demo.repository.ProductRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ControllerAdvice;

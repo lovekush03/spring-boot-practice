@@ -1,7 +1,7 @@
 package com.example.demo.Service;
 
 
-import com.example.demo.models.Student;
+import com.example.demo.Models.Student;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;

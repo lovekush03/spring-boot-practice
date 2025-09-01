@@ -1,4 +1,4 @@
-package com.example.demo.repository;
+package com.example.demo.Repository;
 
 import com.example.demo.entity.Product;
 import org.springframework.data.mongodb.repository.MongoRepository;

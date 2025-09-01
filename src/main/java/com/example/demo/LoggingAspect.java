@@ -13,7 +13,7 @@ public class LoggingAspect {
 
     private final static Logger logger = LoggerFactory.getLogger(LoggingAspect.class);
 
-    @Around("execution(* com.example.demo.Service.ProductService.*(..))")
+    @Around("@annotation(com.example.demo.CustomAnnotation.LogExecutionTime)")
     public Object logExecutionTime(ProceedingJoinPoint joinPoint) throws Throwable {
         long start = System.currentTimeMillis();
 

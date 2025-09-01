@@ -1,4 +1,4 @@
-package com.example.demo.controller;
+package com.example.demo.Controller;
 
 import com.example.demo.Service.ProductService;
 import com.example.demo.entity.Product;

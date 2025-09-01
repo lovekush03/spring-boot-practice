@@ -112,6 +112,13 @@
             <version>2.1.4</version>
         </dependency>
 
+        <!-- Lombok Dependency Maven -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.38</version>
+        </dependency>
+
     </dependencies>
 
     <build>

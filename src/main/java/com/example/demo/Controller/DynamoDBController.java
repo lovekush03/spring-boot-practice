@@ -1,7 +1,6 @@
-package com.example.demo.controller;
+package com.example.demo.Controller;
 
-import com.example.demo.Service.StudentService;
-import com.example.demo.repository.DynamoDBRepository;
+import com.example.demo.Repository.DynamoDBRepository;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

@@ -1,9 +1,9 @@
-package com.example.demo.controller;
+package com.example.demo.Controller;
 
 import com.example.demo.DTO.UserDTO;
 import com.example.demo.Exception.InvalidUserException;
 import com.example.demo.Service.ScopedService;
-import com.example.demo.models.GreetRequest;
+import com.example.demo.Models.GreetRequest;
 import jakarta.validation.Valid;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
