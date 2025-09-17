@@ -61,36 +61,36 @@
             <artifactId>spring-boot-starter-aop</artifactId>
         </dependency>
 
-        <dependency>
-            <groupId>software.amazon.awssdk</groupId>
-            <artifactId>dynamodb</artifactId>
-            <version>2.25.63</version> <!-- use latest version -->
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>software.amazon.awssdk</groupId>-->
+<!--            <artifactId>dynamodb</artifactId>-->
+<!--            <version>2.25.63</version> &lt;!&ndash; use latest version &ndash;&gt;-->
+<!--        </dependency>-->
 
-        <dependency>
-            <groupId>software.amazon.awssdk</groupId>
-            <artifactId>dynamodb-enhanced</artifactId>
-            <version>2.25.63</version> <!-- or the latest available -->
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>software.amazon.awssdk</groupId>-->
+<!--            <artifactId>dynamodb-enhanced</artifactId>-->
+<!--            <version>2.25.63</version> &lt;!&ndash; or the latest available &ndash;&gt;-->
+<!--        </dependency>-->
 
-        <dependency>
-            <groupId>software.amazon.awssdk</groupId>
-            <artifactId>url-connection-client</artifactId>
-            <version>2.25.63</version>  <!-- use the version matching your AWS SDK -->
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>software.amazon.awssdk</groupId>-->
+<!--            <artifactId>url-connection-client</artifactId>-->
+<!--            <version>2.25.63</version>  &lt;!&ndash; use the version matching your AWS SDK &ndash;&gt;-->
+<!--        </dependency>-->
 
 
-        <dependency>
-            <groupId>software.amazon.awssdk</groupId>
-            <artifactId>auth</artifactId>
-            <version>2.25.63</version>
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>software.amazon.awssdk</groupId>-->
+<!--            <artifactId>auth</artifactId>-->
+<!--            <version>2.25.63</version>-->
+<!--        </dependency>-->
 
-        <dependency>
-            <groupId>com.github.derjust</groupId>
-            <artifactId>spring-data-dynamodb</artifactId>
-            <version>5.1.0</version>
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>com.github.derjust</groupId>-->
+<!--            <artifactId>spring-data-dynamodb</artifactId>-->
+<!--            <version>5.1.0</version>-->
+<!--        </dependency>-->
 
         <!-- Dependency for Swagger UI + Json Generation-->
         <dependency>
@@ -117,6 +117,13 @@
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <version>1.18.38</version>
+        </dependency>
+
+        <!-- AWS Secret Manager Dependency -->
+        <dependency>
+            <groupId>io.awspring.cloud</groupId>
+            <artifactId>spring-cloud-aws-starter-secrets-manager</artifactId>
+            <version>3.3.1</version>
         </dependency>
 
     </dependencies>

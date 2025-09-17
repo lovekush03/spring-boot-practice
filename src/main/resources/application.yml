@@ -1,4 +1,6 @@
 spring:
+  config:
+    import: optional:aws-secretsmanager:/secrets/mysecrets   #Similar to name in AWS Secret Manager Secret Name
   application:
     name: demo
   data:
@@ -11,3 +13,4 @@ server:
   port: 8089
 app:
   message: This message is from common profile file
+my-custom-property: ${my-first-secret}
